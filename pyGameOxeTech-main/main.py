@@ -4,7 +4,7 @@ import random
 
 alturaTela = 800
 larguraTela = 500
-
+#anotacao teste
 imgCano = pygame.transform.scale2x(pygame.image.load(os.path.join('assets','pipe.png')))
 imgBase = pygame.transform.scale2x(pygame.image.load(os.path.join('assets','base.png')))
 imgFundo = pygame.transform.scale2x(pygame.image.load(os.path.join('assets','bg.png')))
